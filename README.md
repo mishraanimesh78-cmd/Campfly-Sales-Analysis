@@ -4,9 +4,13 @@ This Power BI project provides an interactive sales analysis dashboard for Campf
 Key features of the project include:
 
 -Data cleaning and transformation using Power Query
+
 -Data modeling and relationship management
+
 -DAX measures and calculated columns for KPI analysis
+
 -Interactive dashboards with filters and slicers
+
 -Visual analysis of sales trends, top-performing products, and customer insights
 
 
